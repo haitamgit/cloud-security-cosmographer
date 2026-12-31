@@ -1,5 +1,7 @@
 # Cloud Security Cosmographer
 
+[Objectif et contribution](https://haitamgit.github.io/cybersecurity-learning-portfolio/01-Laboratoires/Cloud-Security/Contribution.html) · [Résultats et figures](https://haitamgit.github.io/cybersecurity-learning-portfolio/01-Laboratoires/Cloud-Security/index.html) · [Rapport PDF](https://haitamgit.github.io/cybersecurity-learning-portfolio/01-Laboratoires/Cloud-Security/Rapport.pdf)
+
 Audit a synthetic AWS inventory and compare ten configuration controls.
 
 ## Run locally
